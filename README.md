@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm S Mekadharshini</h1>
+<h1 align="center">👋 Hi, I'm Mekadharshini S</h1>
 <h3 align="center">💻 Aspiring Software Engineer | CSE Student | Future Tech Innovator 🚀</h3>
 
 <p align="center">
@@ -8,7 +8,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20Views&color=ff69b4&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=mekadharshini-s&label=Profile%20Views&color=ff69b4&style=flat" />
 </p>
 
 ---
@@ -70,8 +70,8 @@
 ## 📊 GitHub Analytics  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mekadharshini-s&show_icons=true&theme=radical&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mekadharshini-s&theme=radical&hide_border=true" />
 </p>
 
 ---
@@ -79,7 +79,7 @@
 ## 📈 Contribution Graph  
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mekadharshini-s&theme=react-dark&hide_border=true" />
 </p>
 
 ---
