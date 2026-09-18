@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm MEKADHARSHINI S</h1>
 
 <h3 align="center">
-Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Certified
+Computer Science Engineering Student | Aspiring Software Engineer | Microsoft Azure AI Certified
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&lines=Aspiring+Software+Engineer;Java+%7C+Web+Development+%7C+AI;Microsoft+Azure+AI+Certified;Building+Practical+Technology+Solutions;Always+Learning+%26+Growing+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&lines=Aspiring+Software+Engineer;Java+%7C+Web+Development+%7C+AI;Microsoft+Azure+AI+Certified;Interested+in+Generative+AI;Building+Practical+Solutions;Always+Learning+%26+Growing+🚀" />
 </p>
 
 <p align="center">
@@ -18,15 +18,15 @@ Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Cer
 
 🎓 Computer Science Engineering student at **M. Kumarasamy College of Engineering**
 
-💻 Interested in **Software Development, Web Development, and Artificial Intelligence**
+💻 Interested in **Software Development and Artificial Intelligence**
 
-☁️ **Microsoft Azure AI Certified** – AI-900 & AI-102
+🤖 Microsoft Azure AI certified with a strong interest in **Generative AI**
 
 🚀 Hands-on experience through **academic projects and web development internship**
 
-🧠 Interested in **Generative AI, Responsible AI, and emerging technologies**
+🧠 Passionate about learning emerging technologies and building practical solutions
 
-🎯 Aspiring to build practical solutions for real-world problems
+🎯 Aspiring to grow as a **Software Engineer**
 
 ---
 
@@ -36,9 +36,9 @@ Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Cer
 - Java
 - Python (Basics)
 
-### 🌐 Web Development
-- HTML5
-- CSS3
+### 🌐 Web Technologies
+- HTML
+- CSS
 - PHP
 
 ### 🤖 AI
@@ -49,8 +49,13 @@ Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Cer
 ### 🔧 Tools
 - GitHub
 - VS Code
-- Azure AI Studio
-- Azure Portal
+
+---
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Generative AI
 
 ---
 
@@ -60,31 +65,31 @@ Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Cer
 
 🏆 **Microsoft Certified: Azure AI Fundamentals (AI-900)**
 
-📘 Human Computer Interaction – NPTEL
+📘 **Human Computer Interaction – NPTEL**
 
-📘 Industry 4.0 and Industrial Internet of Things – NPTEL
+📘 **Industry 4.0 and Industrial Internet of Things – NPTEL**
 
-📘 HTML5 – Infosys Springboard
+📘 **HTML5 – Infosys Springboard**
 
-📘 CSS3 – Infosys Springboard
+📘 **CSS3 – Infosys Springboard**
 
-📘 Introduction to Microsoft Excel – Coursera
+📘 **Introduction to Microsoft Excel – Coursera**
 
 ---
 
 ## 💼 Internship
 
-### Web Developer Intern – HDLC Technologies, Chennai
+### Web Developer Intern | HDLC Technologies, Chennai
 
 - Created web pages using **HTML, CSS, and PHP**
-- Implemented basic functionality for web pages using PHP
+- Implemented basic functionality for web pages using **PHP**
 - Performed basic testing and troubleshooting of web pages
 
 ---
 
 ## 🚀 Projects
 
-### 🏥 Smart IV Vein Needle Displacement Detector
+### 🏥 Smart IV Vein Needle Displacement Detector | 2025
 
 - Designed a Smart IV monitoring system to detect needle displacement using IR sensors
 - Integrated Arduino, IR sensor, and buzzer to provide an alert when displacement is detected
@@ -94,45 +99,37 @@ Computer Science Engineering Student | Aspiring Software Engineer | Azure AI Cer
 
 ---
 
-### 📱 Simple Contact Book Web App
+### 📱 Simple Contact Book Web App | 2025
 
 - Developed a web application to store and manage contact details
 - Implemented add, update, delete, and search functionalities
 - Designed a simple and user-friendly interface for contact management
 
-**Technologies:** HTML • CSS • PHP • MySQL
+**Technologies:** HTML • CSS • PHP
 
 ---
 
-### 💊 Pharmacy Management System
+### 💊 Pharmacy Management System | 2024
 
 - Created a web-based system to manage pharmacy-related information
 - Implemented features for managing medicines, sales, and customer records
 - Added CRUD functionality to efficiently manage system information
 
-**Technologies:** HTML • CSS • PHP • MySQL
+**Technologies:** HTML • CSS • PHP
 
 ---
 
-## 🏆 Achievements & Activities
+## 🏆 Activities
 
-🎤 **Technical Paper Presenter** – "Future of AI"  
+🎤 **Technical Paper Presenter – "Future of AI"**  
 Kongu Engineering College | 2024
 
-🏅 **National-Level Hackathon Participant** – Cyberthon  
+🏅 **National-Level Hackathon Participant – Cyberthon**  
 Kumaraguru College of Engineering | 2025
 
 ---
 
-## 🎯 Areas of Interest
-
-💻 Software Development  
-🤖 Artificial Intelligence & Generative AI  
-🌐 Web Development
-
----
-
-## 🌱 Currently Learning
+## 📚 Currently Learning
 
 - Data Structures & Algorithms
 - Software Development
@@ -154,11 +151,19 @@ Kumaraguru College of Engineering | 2025
 
 ---
 
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mekadharshini&theme=react-dark&hide_border=true&area=true" />
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -174,7 +179,9 @@ Kumaraguru College of Engineering | 2025
 
 💃 I enjoy dancing and listening to music.
 
-🎯 I believe in learning consistently and improving step by step.
+🎵 I love listening to music while relaxing and learning.
+
+🚀 I believe in learning consistently and improving step by step.
 
 ---
 
